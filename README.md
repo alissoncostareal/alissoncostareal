@@ -1,16 +1,13 @@
-## Hi there 👋
+# Alisson Costa
 
-<!--
-**alissoncostareal/alissoncostareal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Engineer, Software Engineer and Senior Full-Stack Developer with almost 10 years of experience, including international team work.
 
-Here are some ideas to get you started:
+I built PartiuMenu, a production delivery platform with AI agents on WhatsApp, digital menus, POS, payments and marketplace integrations. My recent work focuses on reliable AI in real operations: tool calling, human confirmation, idempotency, Outbox, RabbitMQ, DLQ and Kubernetes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Main stack:** Go · PHP/Laravel · Python · Node.js/TypeScript · C#/.NET · React  
+**Also proven:** Java/Spring AI · PostgreSQL · Redis · Docker · Kubernetes
+
+- Product: https://partiumenu.com.br
+- LinkedIn: https://www.linkedin.com/in/alisson-costa-pereira/
+
+Open to remote AI Engineer, Software Engineer and Senior Full-Stack Developer roles.
